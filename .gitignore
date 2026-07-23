@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+src/jax_plugins/metal_shim/*.dylib
+shim/*.dylib
+.venv/

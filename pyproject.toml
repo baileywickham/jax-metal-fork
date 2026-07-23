@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jax-metal-fork"
+version = "0.1.0"
+description = "Apple's jax-metal PJRT plugin resurrected for current JAX via a compatibility shim"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = ["jax>=0.7"]
+
+[project.urls]
+Homepage = "https://github.com/baileywickham/jax-metal-fork"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["jax_plugins.metal_shim"]
+
+[tool.setuptools.package-data]
+"jax_plugins.metal_shim" = ["*.dylib"]
